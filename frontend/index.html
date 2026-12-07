@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IFCE · Calibração de Instrumentos</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <style>
+      body { font-family: sans-serif; color: #23252b; background: #f6f7f8; margin: 0; }
+      main { max-width: 1000px; margin: 0 auto; padding: 24px 16px 64px; }
+      h1 { border-bottom: 3px solid #cd191e; padding-bottom: 8px; }
+      h2 { color: #2f9e41; }
+      section { background: #fff; border: 1px solid #dce0e3; padding: 16px; margin-top: 20px; }
+      table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+      th, td { text-align: left; padding: 8px; border-bottom: 1px solid #dce0e3; }
+      tr.selecionada { background: #eaf6ec; }
+      .em-dia { color: #2f9e41; font-weight: bold; }
+      .vencida { color: #cd191e; font-weight: bold; }
+      .formulario { display: grid; gap: 10px; max-width: 420px; margin-top: 16px; }
+      label { display: grid; gap: 4px; font-weight: bold; font-size: 14px; }
+      input, select { padding: 8px; font-size: 14px; }
+      button { padding: 7px 12px; border: 1px solid #2f9e41; background: #2f9e41; color: #fff; cursor: pointer; }
+      button.secundario { background: #fff; color: #23252b; border-color: #c4c9cd; }
+      .acoes { display: flex; gap: 6px; }
+      .erro { border-left: 4px solid #cd191e; background: #fdeaea; color: #cd191e; padding: 10px 14px; }
+      .barra meter { width: 100%; max-width: 500px; height: 24px; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/App.jsx"></script>
+  </body>
+</html>
