@@ -1,5 +1,3 @@
-# Imagens oficiais, sem Dockerfile: o código vem da pasta e as dependências são instaladas ao subir.
-# As portas ficam em 127.0.0.1 porque a API não tem login.
 services:
   backend:
     image: python:3.13-slim
