@@ -8,8 +8,6 @@ A aplicação roda com Docker.
 - CRUD de calibrações (data, validade, laboratório, resultado). Um instrumento tem várias calibrações (1:N).
 - Envio e download do certificado de calibração em PDF.
 - Situação de cada instrumento: "Em dia" se a validade da calibração mais recente ainda não passou; caso contrário "Vencida" (inclui instrumento sem calibração).
-- Gráfico de barras com a quantidade de instrumentos em dia e vencidos.
-- Botão "Carregar dados de exemplo": cria 6 instrumentos usando nomes de empresas da API pública JSONPlaceholder.
 
 ## Como rodar
 Use [Docker Desktop](https://www.docker.com/products/docker-desktop/) instalado e aberto.
@@ -19,7 +17,7 @@ Use [Docker Desktop](https://www.docker.com/products/docker-desktop/) instalado 
 ```
 docker compose up
 ```
-3. Espere aparecer `Application startup complete` (a primeira vez demora mais) e abra http://localhost:5173.
+3. Espere aparecer `Application startup complete` e abra http://localhost:5173.
 
 A documentação automática da API fica em http://localhost:8000/docs.
 
